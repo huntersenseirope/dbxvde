@@ -1,0 +1,13 @@
+.git/
+.gitignore
+.env*
+node_modules/
+test.mjs
+research/
+examples/
+tape.mjs
+README.md
+preview.png
+assets/*.gif
+assets/guide*
+assets/cover*
